@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+  <meta charset="UTF-8">
+  <title>Kiki & Dušan 💖</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Poppins", sans-serif;
+      text-align: center;
+      background: #f5f5f5;
+      color: #333;
+    }
+
+    .page {
+      display: none;
+      min-height: 100vh;
+      padding: 40px 20px;
+      box-sizing: border-box;
+    }
+
+    .active {
+      display: block;
+    }
+
+    h1, h2, p {
+      margin-bottom: 20px;
+      line-height: 1.6;
+    }
+
+    .btn {
+      display: block;
+      margin: 15px auto;
+      padding: 12px 20px;
+      border-radius: 25px;
+      font-size: 18px;
+      border: none;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      transform: scale(1.05);
+    }
+
+    .heart-btn {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      font-size: 30px;
+      background: none;
+      border: none;
+      cursor: pointer;
+    }
+
+    /* Boje za stranice */
+    .blue { background: #cce6ff; }
+    .purple { background: #b19cd9; color: #fff; }
+    .pink { background: #ffd6e7; }
+    .darkblue { background: #0a1f44; color: #fff; }
+
+    /* Padajuća srca */
+    .heart {
+      position: fixed;
+      top: -20px;
+      color: white;
+      font-size: 24px;
+      animation: fall 5s linear forwards;
+    }
+    @keyframes fall {
+      to {
+        transform: translateY(110vh);
+        opacity: 0;
+      }
+    }
+
+    /* Popup */
+    .popup {
+      position: fixed;
+      top: 40%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      background: #ffcccc;
+      padding: 20px;
+      border-radius: 15px;
+      font-size: 20px;
+      display: none;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Početna -->
+  <div id="home" class="page active">
+    <h2>Današnji dan nije bio baš najlepši zar ne?</h2>
+    <p>Ne želim da odem na spavanje dok ne razrešimo neke stvari.  
+    Pa rekli smo ljubavi da nema nervozni na spavanje ;)  
+    Sad ćemo mi to lepo zajedno.. ovo je tvoj safe place i ne trebaš se ničega plašiti!  
+    O čemu želiš prvo da porazgovaramo? Biraj srećo:</p>
+
+    <button class="btn" onclick="showPage('zbrka')">Današnja zbrka</button>
+    <button class="btn" onclick="showPage('paznja')">želim da ti skrenem pažnju na nešto..</button>
+    <button class="btn" onclick="showPage('pas')">🐶</button>
+    <button class="btn" onclick="showPage('podsetnik')">Mini podsetnik</button>
+  </div>
+
+  <!-- Stranica 1 -->
+  <div id="zbrka" class="page blue">
+    <h2>Današnja zbrka 💙</h2>
+    <p>Danas je došlo do jako bezveze situacija ako se tako može i nazvati. Ne treba ti nikakvo objašnjenje da bi popravilo ovu situaciju treba ti izvinjenje. Ljubavi došlo je samo do nesporazuma i dve strane su gledale svaka svoju umesto da sastave u jednu. Ja sam mislila da ti izbegavaš pitanje a nisam ni skontala da si odgovorio odma na početku i tako sam započela nešto do čega ne bi ni došlo da ja nisam mahala glavu na sve strane. Tako da ovo danas je bila isključivo moja krivica i želim putem ovoga da ti se izvinim za to kako sam napravim da se osećaš i u šta sam te uvela. Nije mi bila namera da ništa izazovem to se nadam da znaš. Stvarno mi je žao Dušane i nije me sramota da ti se izvinim jer znam da je bila moja  greška. I hope we can fix this together babe. Ja te mnogo volim i ne želim da odemo na spavanje ovakvi bubo. Nadam se da prihvataš moje izvinjenje a ja cu u buduće da se potrudim da više obraćam pažnju pre nego što odreagujem, nastavim ili izazovem. Voli te tvoja Kiki🤍</p>
+    <button class="heart-btn" onclick="showPage('home')">❤️</button>
+  </div>
+
+  <!-- Stranica 2 -->
+  <div id="paznja" class="page purple">
+    <h2>Želim da ti skrenem pažnju 💜</h2>
+    <p>Cao Bubice, ovaj sadržaj ne bi trebalo ni na kakav način da te uznemiri niti povredi samo da ti na lep načina skrene pažnju na nešto što već neko vreme radiš a spomenuto ti je. 
+    <br><br>
+    A) Kada se desi neki sukob, ne vezano za danas pričam za generalne situaciju u tom trenutku naravno obe strane reaguju kako ja tako i ti, ali ti čim se desi nešto loše zaboravljaš na sve dobro. Evo najlakši primer koji  se nije desio ali će te približiti situaciji. Zamisli da mi jedemo lizalice svaki dan. I dodje jedan dan gde se naljutimo i ja ti pojedem lizalicu i ti meni kažeš "Nije fer jebote opet si mi pojela lizalicu" i potpuno zaboraviš kako smo ih lepo zajedno jeli i kažeš to kao da se desi svaki dan a ja koliko sam pri sebi znam da nije svaki dan. Ovo je jedan primer nečega što radiš već neko vreme. Neke stvari se jesu ponavljale to moram da priznam ali od 20 stvari za koje kažeš da su se ponavljale možda su 3 zapravo nekoliko puta. Molim te kada se desi nešto što samnom što sa bilo kime nemoj zaboraviti kako je lepu temu i pouku knjiga imala samo zbog jedne loše strane.
+    <br><br>
+    B) U poslednje vreme nije bilo toliko čačkanja koliko inace ali isto tako u poslednje vreme izgleda kao da ne vidiš da smo mi tim. Zar zaboravljaš to? U ovakvim situacijama dok ja kažem ajde stani čekaj da popričamo i objasnim situaciju najbolje moguće, pokušam sama da raščešljam konce (ne samo za danas ali i danas je bila jedna od situacija) imam iskren osećaj kao da mi samo daješ i daješ konce. Cilj svakog čačkanja do kog ne bi ni  trebalo da dodje u prvom planu ali ako dodje sama poenta je da izađemo zajedno. Ovo nije zajedno Dušane. Stvarno se osećam kao da ja pokušavam da raščešljam stvari dok ti kopas dublje. Razmisli malo o ovome i videćeš da je tako. Ne tražim od tebe ništa više nego da na stvari ne gledaš kao da trebaš da nalaziš neke konce i da na njih pokazuješ dok se ja mučim sa celim klupkom. Hajde u buduće da sednemo medo i zajedno da rešimo šta god nam stane na put. Mislim da samo tako možemo da izađemo jači. I hope you understand what I was trying to say :(
+    <br><br>
+    (molim te nemoj da se ljutiš zbog ovoga)</p>
+    <p>🐻</p>
+    <button class="heart-btn" onclick="showPage('home')">❤️</button>
+  </div>
+
+  <!-- Stranica 3 -->
+  <div id="pas" class="page pink">
+    <h2>Da li želiš da imamo debelo kuče? 🐾</h2>
+    <button class="btn" onclick="dogAnswer(true)">DA</button>
+    <button class="btn" onclick="dogAnswer(false)">NE</button>
+    <div id="dog-result"></div>
+    <div class="popup" id="popup">Loš izbor pokušaj te ponovo</div>
+    <button class="heart-btn" onclick="showPage('home')">❤️</button>
+  </div>
+
+  <!-- Stranica 4 -->
+  <div id="podsetnik" class="page darkblue">
+    <h2>Mini podsetnik 💌</h2>
+    <p>Dragi moj medo (da sad si pored sreće, ljubavi, duše, bubice i medaaaa) mali podsetnik da koliko god da je grozno na kraju dana.. Znaš šta? Upravo tako.. Opet smo tu ti i ja. Izdajemo umorni, tužni, ljuti, zbunjeni, opušteni, srećni, nasmejani, uplakani ali makar izađemo zajedno. Koliko god da je zeznuto opet imamo jedno drugo i nikad neće doći do toga da mi imamo neki konflikt i da ja tebe ili ti mene pozoveš i da se drugo ne javi zbog tog "konflikta". A to je pobeda sama po sebi. Ja ću uvek biti tu za tebe i trudiću se da budem bja ne samo devojka, nego i osoba jer znam koliko zaslužuješ i da mogu ja mnogo bolje. Hvala ti za svaki sekund koji potrošiš na mene i hvala ti sto ipak skupiš snage da proveriš kako sam iako si mrtav bolestan. Hvala ti što uključuješ moja osećanja u svest i hvala ti što si uvek tu. Nema cveta ni planete gde Kiki ne može stići za svoje dete(ti)!!! Stvarno te jako mnogo puno volim i neću da se ovo ovako uspava. No no. We fight, we fix, we stay. Tako mora. Tako da ovo je bubice samo mali podsetnik da nema stvari koja moze da se desi pa da te ja sad kao nesto manje volim. Ja i kad sam ljuta i povređena pa cu da puknem od ljubavi prema tebi. VOLIM TE DUŠANE NAJVIŠE NA SVETU I TI SI NESTO NAJLEPŠE ŠTO MI SE IKADA DESILO ZNAJJJ TOOOOO!!!!!!!! VOLIMMMMM TEEEEEEEEE</p>
+    <p>🐻😊</p>
+    <button class="heart-btn" onclick="showPage('home')">❤️</button>
+  </div>
+
+  <script>
+    function showPage(id) {
+      document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+      document.getElementById(id).classList.add('active');
+
+      if (id === "podsetnik") {
+        startHearts();
+      }
+    }
+
+    // Pas opcija
+    function dogAnswer(choice) {
+      const result = document.getElementById("dog-result");
+      const popup = document.getElementById("popup");
+      result.innerHTML = "";
+      if (choice) {
+        result.innerHTML = "<h2>JEJJJJ IMAĆEMO DEBELU PUFNU 🐶🎉</h2>";
+      } else {
+        popup.style.display = "block";
+      }
+    }
+
+    document.getElementById("popup").onclick = function() {
+      this.style.display = "none";
+    }
+
+    // Padajuća srca
+    function startHearts() {
+      const interval = setInterval(() => {
+        if (!document.getElementById("podsetnik").classList.contains("active")) {
+          clearInterval(interval);
+          return;
+        }
+        const heart = document.createElement("div");
+        heart.className = "heart";
+        heart.innerText = "🤍";
+        heart.style.left = Math.random() * 100 + "vw";
+        heart.style.fontSize = (20 + Math.random() * 20) + "px";
+        document.body.appendChild(heart);
+        setTimeout(() => heart.remove(), 5000);
+      }, 500);
+    }
+  </script>
+</body>
+</html>
